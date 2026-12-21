@@ -12,7 +12,7 @@ We use the [UCI Obesity Levels dataset](https://doi.org/10.24432/C5H31Z), which 
 
 ## Report
 
-The final report can be found [here](https://ubc-mds-2026-27.github.io/DSCI-522-Group-03-Comparing-Model-Performance-For-Obesity-Level-Prediction/) (HTML), or as a [PDF](reports/obesity-prediction.pdf)
+The final report can be found [here](https://sebas-tenro.github.io/Obesity_Level_Prediction/) (HTML), or as a [PDF](docs/obesity-prediction.pdf).
 
 ## Usage
 
