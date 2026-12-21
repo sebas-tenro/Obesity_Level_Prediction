@@ -24,8 +24,8 @@ The analysis runs in a Docker container so everyone uses the same software and p
 The first time you run the project, install and launch [Docker](https://www.docker.com/get-started/), then clone this repository and move into it:
 
 ```bash
-git clone https://github.com/UBC-MDS-2026-27/DSCI-522-Group-03-Comparing-Model-Performance-For-Obesity-Level-Prediction.git
-cd DSCI-522-Group-03-Comparing-Model-Performance-For-Obesity-Level-Prediction
+git clone https://github.com/sebas-tenro/Obesity_Level_Prediction.git
+cd Obesity_Level_Prediction
 ```
 
 Run all the commands below from the root of this repository.
